@@ -1,0 +1,41 @@
+{
+  "$schema": "https://json-schema.org/draft/2020-12/schema",
+  "type": "object",
+  "properties": {
+    "username": {
+      "type": "string",
+      "title": "tplink.config.username"
+    },
+    "password": {
+      "type": "string",
+      "format": "password",
+      "title": "tplink.config.password"
+    },
+    "discovery": {
+      "type": "boolean",
+      "default": true,
+      "title": "tplink.config.discovery"
+    },
+    "hosts": {
+      "type": "array",
+      "items": {
+        "type": "string"
+      },
+      "uniqueItems": true,
+      "maxItems": 64,
+      "title": "tplink.config.hosts"
+    },
+    "broadcast": {
+      "type": "string",
+      "default": "255.255.255.255",
+      "title": "tplink.config.broadcast"
+    },
+    "poll_seconds": {
+      "type": "integer",
+      "minimum": 5,
+      "maximum": 3600,
+      "default": 15,
+      "title": "tplink.config.poll_seconds"
+    }
+  }
+}

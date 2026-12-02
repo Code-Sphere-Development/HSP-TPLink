@@ -1,0 +1,8 @@
+{
+  "tplink.config.username": "TP-Link account (email address): needed for Tapo and newer Kasa devices (KLAP); leave empty if you only have Kasa devices with the legacy protocol",
+  "tplink.config.password": "Password of the TP-Link account (stays local: it is only used to sign in to the devices on your home network, never sent to the TP-Link cloud)",
+  "tplink.config.discovery": "Search the network for devices automatically (UDP broadcast, every 10 minutes)",
+  "tplink.config.hosts": "Fixed addresses (IP or hostname) for devices the search cannot reach, e.g. in another subnet",
+  "tplink.config.broadcast": "Broadcast address of the search (IPv4, default 255.255.255.255; with several network cards the broadcast address of the home network, e.g. 192.168.1.255)",
+  "tplink.config.poll_seconds": "Polling interval in seconds (5–3600)"
+}

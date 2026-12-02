@@ -1,0 +1,7 @@
+id: tplink
+name: {de: TP-Link Kasa/Tapo, en: TP-Link Kasa/Tapo}
+version: 0.1.0
+protocol: 1
+executable: plugin-tplink   # built by `make build` (go build .)
+config_schema: schema.json
+translations: i18n
