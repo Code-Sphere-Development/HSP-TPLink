@@ -73,7 +73,7 @@ func TestManifest(t *testing.T) {
 		t.Fatal(err)
 	}
 	s := string(b)
-	for _, want := range []string{"id: tplink\n", "name: {de: TP-Link Kasa/Tapo, en: TP-Link Kasa/Tapo}", "version: 0.1.0\n",
+	for _, want := range []string{"id: tplink\n", "name: {de: TP-Link Kasa/Tapo, en: TP-Link Kasa/Tapo}", "version: 0.1.1\n",
 		"protocol: 1\n", "executable: plugin-tplink"} {
 		if !strings.Contains(s, want) {
 			t.Errorf("plugin.yaml lacks %q", want)
