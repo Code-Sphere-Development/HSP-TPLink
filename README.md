@@ -140,3 +140,7 @@ echte Geräte oder die TP-Link-Cloud.
    öffentlichen HomeSphere-Repo, testet, paketiert für linux/amd64, linux/arm64 und darwin/arm64 und legt das GitHub-Release mit den
    Paketen an. Der Release baut gegen das SDK auf `main` von HomeSphere, nicht gegen den in `go.mod` festgehaltenen Stand.
 4. HomeSphere erkennt das neue Release beim nächsten Abgleich; aktualisiert wird auf Klick.
+
+## Logo
+
+Das Logo (`plugin/ui/logo.svg`) stammt von [Simple Icons](https://simpleicons.org) (CC0). Die Marke gehört ihrem jeweiligen Inhaber; die Nutzung des Logos bedeutet keine Verbindung zum Inhaber.
